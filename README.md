@@ -65,7 +65,6 @@ This notebook supports **Assignment 4 (A4) — Local LLM Chatbot**. The goal is 
 - Demonstrate **multi-turn dialogue** by passing **full message history** (plus an optional **system** message) into each `ollama.chat()` call.
 - Implement a small **interactive UX** (input loop and basic commands) suitable for demonstration and submission.
 
-Check your course syllabus or rubric for exact deliverables (e.g., screenshots, write-up, or submission format).
 
 ---
 
